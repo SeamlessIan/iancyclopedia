@@ -15,8 +15,7 @@ Packing list for a two-night work trip. Numbers correspond to items in the photo
 ### Tech
 
 - [ ] 1. External monitor
-- [ ] 2. HDMI cable
-- [ ] 3. USB-C cable (fast transfer)
+- [ ] 2. USB-C cable (fast transfer)
 - [ ] 4. Lens cleaning wipes
 - [ ] 5. Pens (black + red)
 - [ ] 6. Book (for flight)
@@ -36,6 +35,7 @@ Packing list for a two-night work trip. Numbers correspond to items in the photo
 - [ ] Sports coat
 - [ ] Belt
 - [ ] Dress shoes
+- [ ] 3× dress socks
 
 ### Casual
 - [ ] 2× casual shirts
