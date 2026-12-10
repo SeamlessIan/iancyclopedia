@@ -14,7 +14,7 @@ GIGABYTE GA-880GA-UD3H AM3 AMD 880G SATA 6Gb/s USB 3.0 HDMI ATX AMD Motherboard
 8GB (2x 4GB) Kingston ValueRAM 240-Pin DDR3 SDRAM DDR3 1333 (PC3 10600) Desktop Memory Model KVR1333D3N9K2/8G
 
 ### Video Card
-GTX 6850 (?)
+ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge OC White Edition 8GB GDDR7 128-bit PCI Express 5.0 x8 Graphics Card
 
 ### Network Card
 ASUS PCE-N13 PCI Express 150/300Mbps Transfer/Receive Rate Wireless Adapter
