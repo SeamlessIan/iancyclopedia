@@ -5,7 +5,7 @@ date: 2016-07-25
 
 ## Components
 ### Processor
-AMD Athlon II X4 635 Propus Quad-Core 2.9 GHz Socket AM3 95W ADX635WFK42GM Desktop Processor - OEM
+AMD Ryzen 5 2600X Pinnacle Ridge 6-Core 3.6 GHz (4.2 GHz Max Boost) Socket AM4 95W Desktop Processor
 
 ### Motherboard
 GIGABYTE GA-880GA-UD3H AM3 AMD 880G SATA 6Gb/s USB 3.0 HDMI ATX AMD Motherboard
